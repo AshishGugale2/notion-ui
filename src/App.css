@@ -1,0 +1,13 @@
+/* Ultra-thin violet scrollbar for tags */
+.tags-scrollbar::-webkit-scrollbar {
+  height: 2px;
+}
+
+.tags-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.tags-scrollbar::-webkit-scrollbar-thumb {
+  background: #c4b5fd; /* light violet */
+  border-radius: 9999px;
+}
